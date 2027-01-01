@@ -3,3 +3,5 @@
 
 `CarMate-houses.bin`：3D 路口補的房子（全台灣），App 裡按「下載房子」會自己抓，不用手動下載。
 資料來源：[Overture Maps](https://overturemaps.org) 建築資料（ODbL），房子輪廓來自 Shi et al.，[doi:10.5281/zenodo.8174931](https://doi.org/10.5281/zenodo.8174931)（CC BY 4.0），已簡化、只留路旁的房子。這個檔案以 ODbL 授權提供。道路資料 © OpenStreetMap。
+
+雙北、桃園部分道路的車道數由內政部國土測繪中心的正射影像判讀，可能有錯，請以現場為準。
