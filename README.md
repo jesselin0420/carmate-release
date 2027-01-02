@@ -11,3 +11,5 @@
 機車模式避開的禁行路段取自 © OpenStreetMap contributors（ODbL），可能有漏，請以現場標誌為準。
 
 4.36 是測試版：高架和匝道的高度取自內政部國土測繪中心三維道路模型，可能有誤，請以現場為準。
+
+`CarMate-roads-*.bin`：全台道路地圖（北、中、南），App 會自己下載，不用手動下載。道路資料 © OpenStreetMap contributors（ODbL）。
